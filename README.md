@@ -37,11 +37,11 @@ To run the tests from the command line, you can use the following Gradle command
 
 To log in to the application, you can use the following credentials:
 
-*   **Username**: `user`
-*   **Password**: `pass`
+*   **Username**: `testuser@gmail.com`
+*   **Password**: `password`
 
 For Tests : 
-username :`karthik`
-password : `1234`
+username :`testuser@gmail.com`
+password : `password`
 
 
